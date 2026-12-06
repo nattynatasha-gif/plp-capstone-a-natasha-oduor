@@ -1,7 +1,6 @@
 # Retail Performance Analysis (Olist)
 
 ## Business Problem
-## Business Problem
 
 **Stakeholder:** Head of Marketing at Olist, a Brazilian
 e-commerce marketplace.
