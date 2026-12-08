@@ -25,7 +25,13 @@ The commercial team must decide:
 - Git & GitHub
 
 ## Repository Structure
-()
+plp-capstone-a-natasha-oduor/
+├── data/ # Raw data + documentation + ethics statement
+├── src/ # Reusable cleaning function
+├── notebooks/ # 01_cleaning → 02_eda → 03_analysis
+├── sql/ # All SQL queries used in the analysis
+├── reports/ # Executive summary, slides, stakeholder Excel, dashboard screenshot
+└── requirements.txt
 ## How to Run
 pip install -r requirements.txt
 
