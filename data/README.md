@@ -2,7 +2,7 @@
 
 ## Source
 - Dataset: Brazilian E-Commerce Public Dataset by Olist
-- Link: [paste the Kaggle page URL from your browser]
+- Link: https://www.kaggle.com/search?q=Olist
 - Licence: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce?resource=download&select=olist_sellers_dataset.csv
 - Date accessed: 6 December 2026
 
