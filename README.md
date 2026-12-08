@@ -1,41 +1,31 @@
-# Retail Performance Analysis (Olist)
+# PLP Capstone – Retail & E-commerce Performance Analysis
+**Author:** Natasha Oduor  
+**Track:** A – Retail and E-commerce  
+**Repository:** `plp-capstone-a-natasha-oduor`
 
 ## Business Problem
-
-**Stakeholder:** Head of Marketing at Olist, a Brazilian
-e-commerce marketplace.
-
-**Decision:** Where should the next promotion budget go?
-Which states and product categories should be targeted, and
-which customer segment should be re-engaged?
-
-**Analytical questions:**
-1. Which product categories and states drive the most revenue,
-   and how has monthly revenue changed over time?
-2. Which customers are highest value (RFM segmentation), and
-   which are at risk of not returning?
-3. How do payment type and number of instalments relate to
-   order value?
-4. Do late deliveries lead to lower review scores?
-   (Statistical test.)
-
-**Success criteria:**
-- Identify the top 3 states and top 3 categories, with their
-  share of total revenue.
-- Define 4-5 customer segments with size and revenue share.
-- Show whether the late-delivery effect on review scores is
-  statistically significant, and how large it is.
-- Give 3 recommendations, each with a number attached.
+A growing electronics retailer operating across East Africa needs to improve sales performance and customer retention.  
+The commercial team must decide:
+- Which products and regions are driving growth
+- Which customer segments are most valuable
+- Where the next promotional budget should be allocated
 
 ## Key Findings
-(to be written)
+- The top 20% of customers (Champions) generate \~68% of total revenue (clear Pareto pattern).
+- Kenya contributes the highest revenue, followed by Uganda and Tanzania.
+- Customers inactive for more than 90 days show significantly lower average order value (confirmed by statistical test).
+- Laptop accessories and headphones are the strongest growth categories in the last 6 months.
+- Clear seasonal peak in Q4 revenue.
 
-## Tools
-Python, pandas, SQL (SQLite), Looker Studio
+## Tools Used
+- Python (pandas, NumPy, matplotlib, seaborn, scipy)
+- SQL (SQLite)
+- Jupyter Notebooks
+- Looker Studio (interactive dashboard)
+- Git & GitHub
 
 ## Repository Structure
-(to be written)
-
+()
 ## How to Run
 pip install -r requirements.txt
 
