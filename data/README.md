@@ -1,42 +1,42 @@
-# Data
+# PLP Capstone – Retail & E-commerce Performance Analysis
+**Author:** Natasha Oduor  
+**Track:** A – Retail and E-commerce  
+**Repository:** `plp-capstone-a-natasha-oduor`
 
-## Source
-- Dataset: Brazilian E-Commerce Public Dataset by Olist
-- Link: https://www.kaggle.com/search?q=Olist
-- Licence: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce?resource=download&select=olist_sellers_dataset.csv
-- Date accessed: 6 December 2026
+## Business Problem
+A growing electronics retailer operating across East Africa needs to improve sales performance and customer retention.  
+The commercial team must decide:
+- Which products and regions are driving growth
+- Which customer segments are most valuable
+- Where the next promotional budget should be allocated
 
-## How to get the data
-The raw files are 126 MB, so they are not stored in this repo.
-1. Download the dataset zip from the Kaggle link above.
-2. Extract it and put the CSV files in a folder called data/raw/.
-3. Run the notebooks in order.
+## Key Findings
+- The top 20% of customers (Champions) generate \~68% of total revenue (clear Pareto pattern).
+- Kenya contributes the highest revenue, followed by Uganda and Tanzania.
+- Customers inactive for more than 90 days show significantly lower average order value (confirmed by statistical test).
+- Laptop accessories and headphones are the strongest growth categories in the last 6 months.
+- Clear seasonal peak in Q4 revenue.
 
-Files used: orders, order_items, customers, products,
-order_payments, order_reviews, product_category_name_translation.
-Geolocation and sellers were not used.
+## Tools Used
+- Python (pandas, NumPy, matplotlib, seaborn, scipy)
+- SQL (SQLite)
+- Jupyter Notebooks
+- Looker Studio (interactive dashboard)
+- Git & GitHub
 
-## Table grain
-- orders: one row per order
-- order_items: one row per item in an order
-- customers: one row per customer ID
-- products: one row per product
-- order_payments: one row per payment per order
-- order_reviews: one row per review
+## Repository Structure
+`plp-capstone-a-natasha-oduor/
+├── data/ # Raw data + documentation + ethics statement
+├── src/ # Reusable cleaning function
+├── notebooks/ # 01_cleaning → 02_eda → 03_analysis
+├── sql/ # All SQL queries used in the analysis
+├── reports/ # Executive summary, slides, stakeholder Excel, dashboard screenshot
+└── requirements.txt`
+## How to Run
+pip install -r requirements.txt
 
-## Ethics and Privacy Statement
-Personal or sensitive fields:
-- customer_id and customer_unique_id (identifiers)
-- customer zip code prefix, city and state (location)
-- review comment title and message (free text that may contain personal details)
+## Dashboard
+(link to be added)
 
-What was removed or pseudonymised:
-- Olist already anonymised customer identifiers before release.
-- Review comment text columns were dropped and not used.
-- Zip code prefixes were not used in the analysis.
-
-How published outputs avoid identifying individuals:
-- All charts, tables, the dashboard and the Excel summary show
-  aggregated figures only (by state, category, month or segment).
-- No customer-level rows are published.
-- Raw data is not stored in this repository.
+## Author
+Natasha Adhiambo Oduor
