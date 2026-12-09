@@ -86,7 +86,7 @@ plp-capstone-a-natasha-oduor/
    then `02_eda.ipynb`, then `03_analysis.ipynb`.
 
 ## Dashboard
-- Live dashboard: PASTE YOUR LOOKER STUDIO LINK
+- Live dashboard: https://datastudio.google.com/reporting/5d25f8ba-31fc-460f-b21b-bcff72fcf221
 - Screenshot: `reports/dashboard.png`
 
 ## Limitations
