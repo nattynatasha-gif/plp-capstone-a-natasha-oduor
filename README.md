@@ -13,7 +13,7 @@
 | SQL results, KPI scorecard, statistical test | [notebooks/03_analysis.ipynb](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/notebooks/03_analysis.ipynb) |
 | Six commented SQL queries | [sql/queries.sql](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/sql/queries.sql) |
 | Executive summary | [reports/executive_summary.pdf](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/executive_summary.pdf) and [.md](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/executive_summary.md) |
-| Dashboard screenshot and visual report | [reports/visual_report.pdf](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/dashboard.png), [reports/visual_report.pdf](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/visual_report.pdf) |
+| Dashboard screenshot and visual report | [reports/visual_report.pdf](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/visual_report.pdf), [reports/visual_report.pdf](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/visual_report.pdf) |
 | Slides (10) | [reports/slides.pdf](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/slides.pdf) |
 | Stakeholder Excel summary (filterable) | [reports/stakeholder_summary.xlsx](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/stakeholder_summary.xlsx) |
 | Dependencies | [requirements.txt](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/requirements.txt) |
