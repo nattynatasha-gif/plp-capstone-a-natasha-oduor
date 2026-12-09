@@ -23,8 +23,8 @@ late-delivery effect on reviews, and give recommendations with numbers.
 
 ## Data
 Brazilian E-Commerce Public Dataset by Olist (Kaggle).
-- Source: PASTE YOUR KAGGLE DATASET LINK
-- Licence: PASTE THE LICENCE EXACTLY AS KAGGLE SHOWS IT
+- Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce?resource=download&select=olist_sellers_dataset.csv
+- Licence: CC BY-NC-SA 4.0
 - Date accessed: 6 December 2026
 - Full details, table grain and the Ethics and Privacy Statement are in
   `data/README.md`.
@@ -71,7 +71,7 @@ plp-capstone-a-natasha-oduor/
 |-- sql/
 |   `-- queries.sql          (six commented queries)
 `-- reports/
-    |-- executive_summary.pdf
+    |-- executive_summary.md
     |-- dashboard.png
     |-- slides.pdf
     |-- stakeholder_summary.xlsx
@@ -105,6 +105,6 @@ Natasha Oduor
 
 Junior Data Analyst | Power Learn Project
 
-LinkedIn:https://www.linkedin.com/in/natasha-oduor-8653b331a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+LinkedIn:https://www.linkedin.com/in/natasha-oduor-8653b331a
 
 Email:natashaoduor0@gmail.com 
