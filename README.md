@@ -72,7 +72,7 @@ plp-capstone-a-natasha-oduor/
 |   `-- queries.sql          (six commented queries)
 `-- reports/
     |-- executive_summary.md
-    |-- dashboard.png
+    |-- visual_report.pdf
     |-- slides.pdf
     |-- stakeholder_summary.xlsx
     `-- dashboard_data.csv
