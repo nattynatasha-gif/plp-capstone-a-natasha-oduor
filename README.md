@@ -83,7 +83,7 @@ Each decision from the six-dimension audit is one step and one row in the log:
 - Live dashboard: https://datastudio.google.com/reporting/5d25f8ba-31fc-460f-b21b-bcff72fcf221
 - Backup: [reports/visual_report.pdf](https://github.com/nattynatasha-gif/plp-capstone-a-natasha-oduor/blob/main/reports/visual_report.pdf)
 
-![Dashboard](reports/dashboard.png)
+![Dashboard](reports/visual_report.pdf)
 
 **How the design follows the Week 4 principles:**
 - **One message per chart:** each chart has a title that states its message.
