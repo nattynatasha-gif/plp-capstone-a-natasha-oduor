@@ -103,4 +103,5 @@ plp-capstone-a-natasha-oduor/
 Natasha Oduor
 Junior Data Analyst | Power Learn Project
 LinkedIn:https://www.linkedin.com/in/natasha-oduor-8653b331a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+
 Email:natashaoduor0@gmail.com 
